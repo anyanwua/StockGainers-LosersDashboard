@@ -1,0 +1,108 @@
+:root{
+    --darkgray: #14181c;
+    --winnersgreen:#07a674;
+    --losersred:#ff4143;
+    --blankwhite:#e3e3e3;
+}
+
+
+
+body{
+    background-color: var(--darkgray);
+    color:var(--blankwhite);
+    font-family: Arial, Helvetica, sans-serif;
+    display:block;
+}
+
+
+#header-div{
+    text-align: center;
+    margin-top:3vh;
+    
+}
+
+#todays-biggest-text{
+    font-size:50px;
+}
+
+#gainers-text{
+color:var(--winnersgreen);
+}
+
+#losers-text{
+    color:var(--losersred);
+}
+
+#content-div{
+    justify-content: space-evenly;
+    margin:auto;
+    text-align:center;
+}
+
+#list-div{
+   display:inline-flex;
+   justify-content: left;
+}
+
+#list-item:hover{
+    
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.8);
+}
+
+
+
+li{
+    list-style-type: none;
+}
+
+#list-item{
+    display:inline-flex;
+    border-radius: 5px;
+    border:1px solid gray;
+    margin: 20px 20px;
+    transition: box-shadow 0.1s ease-in-out;
+    height:100%;
+    width:100%;
+    justify-content: space-between;
+}
+
+.ticker-symbol{
+    left: 0%;
+}
+
+.stock-metrics{
+    font-size:16.5px;
+    height:100%;
+    text-align:left;
+}
+
+#list-item *{
+   margin: 0px;
+   padding:4px;
+}
+
+.tickerandname{
+    text-align: left;
+}
+#losers-list-div .jump{
+    color:var(--losersred);
+}
+
+#gainers-list-div .jump{
+    color:var(--winnersgreen);
+}
+
+.ticker-symbol{
+    font-size:18px;
+}
+
+.stock-name{
+    font-size:15px;
+}
+
+#winners{
+    color:green;
+}
+
+
+
